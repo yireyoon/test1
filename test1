@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>네이버 바로가기</title>
+
+  <!-- 모바일 앱처럼 보이게 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#03C75A">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #03C75A;
+      font-family: Arial, sans-serif;
+    }
+    a {
+      text-decoration: none;
+      color: white;
+      font-size: 24px;
+      background: rgba(255,255,255,0.15);
+      padding: 30px 40px;
+      border-radius: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <a href="https://www.naver.com">
+    네이버 열기
+  </a>
+
+</body>
+</html>
